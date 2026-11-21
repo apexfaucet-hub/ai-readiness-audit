@@ -1,0 +1,33 @@
+{
+  "name": "ai-readiness-audit",
+  "version": "1.0.0",
+  "description": "Free zero-dependency CLI to audit any company domain for AI-agent discovery (/llms.txt, A2A agent-card, MCP server card), DMARC/SPF email auth, TLS & HTTP security headers.",
+  "type": "module",
+  "bin": {
+    "ai-readiness-audit": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "llms-txt",
+    "mcp",
+    "a2a",
+    "ai-agents",
+    "dmarc",
+    "spf",
+    "security-headers",
+    "x402",
+    "audit",
+    "cli"
+  ],
+  "homepage": "https://apexfaucet.xyz/b2b/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apexfaucet-hub/ai-readiness-audit.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
